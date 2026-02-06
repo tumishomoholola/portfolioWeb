@@ -1,0 +1,111 @@
+/* BASE STYLING */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #ecf0f1;
+  color: #2c3e50;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+  transition: background 0.5s, color 0.5s;
+}
+
+.contact-info {
+    text-align: center;
+    font-size: 1.1rem;
+    line-height: 2;
+}
+
+.contact-info a {
+    color: #1ABC9C;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.contact-info a:hover {
+    color: #16a085;
+    text-decoration: underline;
+}
+
+
+/* DARK MODE */
+body.dark-mode {
+  background: #2c3e50;
+  color: #ecf0f1;
+}
+body.dark-mode .skill-card { background: #34495e; color: #ecf0f1; }
+body.dark-mode .card { background: #34495e; color: #ecf0f1; }
+body.dark-mode .download-cv { background:#1abc9c; }
+
+/* FLOATING PROFILE */
+.floating-profile {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(44,62,80,0.6);
+  z-index: 1000;
+  transition: transform 0.3s ease;
+}
+.floating-profile img { width: 100%; height: 100%; object-fit: cover; }
+
+/* HERO */
+.hero { text-align:center; padding:80px 20px; }
+.hero-name span { color:#1ABC9C; font-size:3rem; font-weight:bold; }
+.hero-title { margin-top:10px; color:#34495e; font-weight:500; font-size:1.8rem; }
+.intro { max-width:600px; margin:auto; opacity:0.8; }
+
+/* DOWNLOAD CV */
+.download-cv {
+  display:inline-block;
+  margin-top:20px;
+  padding:12px 25px;
+  background:#1ABC9C;
+  color:#fff;
+  text-decoration:none;
+  border-radius:50px;
+  font-weight:bold;
+  transition:0.3s;
+}
+.download-cv:hover { background:#16a085; transform:scale(1.05); }
+
+/* NAVIGATION */
+.sticky-nav { position: sticky; top:0; background:#fff; padding:10px 0; text-align:center; z-index:999; box-shadow:0 2px 5px rgba(0,0,0,0.1);}
+.sticky-nav ul { list-style:none; display:flex; justify-content:center; gap:30px; margin:0; padding:0; }
+.sticky-nav ul li a { color:#2c3e50; text-decoration:none; font-weight:bold; transition:0.3s; }
+.sticky-nav ul li a:hover { color:#1ABC9C; }
+
+/* SECTIONS */
+.section { padding:80px 20px; max-width:1000px; margin:auto; }
+h3 { font-size:2rem; margin-bottom:20px; border-left:6px solid #1ABC9C; padding-left:10px; }
+
+/* SKILLS CARDS */
+.skills-container { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+.skill-card { background:#fff; border-radius:15px; padding:20px; width:150px; text-align:center; box-shadow:0 5px 15px rgba(0,0,0,0.1); transition:0.3s; cursor:pointer; }
+.skill-card:hover { transform:translateY(-10px) scale(1.05); box-shadow:0 10px 25px rgba(0,0,0,0.2); }
+.skill-icon { font-size:3rem; margin-bottom:10px; }
+
+/* PROJECT CARDS */
+.projects-container { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+.card { background:#fff; padding:20px; border-radius:15px; flex:1; min-width:250px; text-align:center; transition:0.4s; box-shadow:0 5px 15px rgba(0,0,0,0.1);}
+.card:hover { transform:translateY(-10px) scale(1.05); box-shadow:0 10px 25px rgba(0,0,0,0.2);}
+.card button { margin-top:10px; padding:10px 20px; border:none; border-radius:50px; background:#1ABC9C; color:#fff; cursor:pointer; transition:0.3s;}
+.card button:hover { background:#16a085; }
+
+/* CONTACT FORM */
+.contact-form { display:flex; flex-direction:column; gap:15px; max-width:500px; margin:auto; }
+.contact-form input, .contact-form textarea { padding:12px; border-radius:10px; border:1px solid #bdc3c7; outline:none; }
+.contact-form button { padding:12px; border:none; border-radius:50px; background:#1ABC9C; color:#fff; font-weight:bold; cursor:pointer; transition:0.3s; }
+.contact-form button:hover { background:#16a085; }
+
+/* BACK TO TOP */
+#backToTop { position:fixed; bottom:30px; right:30px; padding:10px 15px; border:none; border-radius:50%; background:#1ABC9C; color:#fff; cursor:pointer; display:none; z-index:1000; }
+#backToTop:hover { background:#16a085; }
+
+/* ANIMATIONS */
+.fade-in { opacity:0; animation:fadein 1.5s forwards ease; }
+.slide-in { opacity:0; transform:translateY(30px); animation:slidein 1.5s forwards ease; }
+@keyframes fadein { from {opacity:0} to {opacity:1} }
+@keyframes slidein { from {opacity:0; transform:translateY(50px)} to {opacity:1; transform:translateY(0)} }
